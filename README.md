@@ -107,9 +107,9 @@ analyzer.generate_report()
 
 Install all dependencies:
 
-```bash
-pip install pandas matplotlib numpy openpyxl
-```
+<!-- bash
+pip install pandas matplotlib numpy openpyxl -->
+
 
 ## Sample Data Format
 
